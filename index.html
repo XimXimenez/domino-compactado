@@ -13,7 +13,7 @@
             min-height: 100vh;*/
             color: #ccc;
         }
-        
+
         .container {
             max-width: 1600px;
             margin: 0 auto;
@@ -22,27 +22,27 @@
             box-shadow: 0 20px 40px rgba(0,0,0,0.1);
             overflow: hidden;
         }
-        
+
         .header {
             background-color: #42858c;
             color: white;
             padding: 20px 30px;
             text-align: center;
         }
-        
+
         .header h1 {
             margin: 0;
             font-size: 2.5em;
             font-weight: 300;
         }
-        
+
         .main-content {
             display: flex;
             flex-direction: column;
             gap: 30px;
             padding: 30px;
         }
-        
+
         .controls {
             display: flex;
             gap: 20px;
@@ -50,31 +50,38 @@
             flex-wrap: wrap;
             width: 100%;
         }
-        
+
+        .import-export-controls {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: -10px;
+        }
+
         .game-section {
             display: grid;
             grid-template-columns: 1fr 150px 300px;
             gap: 20px;
         }
-        
+
         .game-area {
             display: flex;
             flex-direction: column;
             gap: 20px;
         }
-        
+
         .control-group {
             display: flex;
             flex-direction: column;
             gap: 5px;
         }
-        
+
         .control-group label {
             font-weight: 600;
             color: #555;
             font-size: 0.9em;
         }
-        
+
         select, button {
             padding: 10px 15px;
             border: 2px solid #ddd;
@@ -84,25 +91,25 @@
             cursor: pointer;
             transition: all 0.3s ease;
         }
-        
+
         select:focus, button:hover {
             border-color: #42858c;
             outline: none;
             box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.1);
         }
-        
+
         button {
             background-color: #42858c;
             color: white;
             border: none;
             font-weight: 600;
         }
-        
+
         button:hover {
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(79, 172, 254, 0.3);
         }
-        
+
         .stats {
             display: flex;
             gap: 20px;
@@ -111,25 +118,25 @@
             border-radius: 10px;
             border: 2px solid #42858c;
         }
-        
+
         .stat {
             text-align: center;
             flex: 1;
         }
-        
+
         .stat-value {
             font-size: 2em;
             font-weight: bold;
             color: #42858c;
             display: block;
         }
-        
+
         .stat-label {
             font-size: 0.9em;
             color: #666;
             margin-top: 5px;
         }
-        
+
         .grid-container {
             display: flex;
             justify-content: center;
@@ -139,7 +146,7 @@
             border: 2px solid #e9ecef;
             min-height: 300px;
         }
-        
+
         .grid {
             display: grid;
             gap: 2px;
@@ -148,7 +155,7 @@
             border-radius: 8px;
             align-self: start;
         }
-        
+
         .cell {
             width: 35px;
             height: 35px;
@@ -164,35 +171,35 @@
             transition: all 0.2s ease;
             position: relative;
         }
-        
+
         .cell:hover {
             border-color: #42858c;
             background: #f0f8ff;
         }
-        
+
         .cell.filled {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
             border-color: #5a67d8;
         }
-        
+
         .cell.highlight {
             background: #fff3cd !important;
             border-color: #ffc107 !important;
             color: #856404 !important;
             animation: pulse 1s infinite;
         }
-        
+
         .cell.last-placed {
             animation: celebrate 0.6s ease;
         }
-        
+
         .cell.editing {
             border-color: #28a745 !important;
             box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.2);
             background: #f8fff8 !important;
         }
-        
+
         .cell input {
             background: transparent;
             border: none;
@@ -203,44 +210,44 @@
             width: 100%;
             height: 100%;
         }
-        
+
         .cell input:focus {
             outline: none;
         }
-        
+
         @keyframes pulse {
             0%, 100% { transform: scale(1); }
             50% { transform: scale(1.05); }
         }
-        
+
         @keyframes celebrate {
             0% { transform: scale(1); }
             25% { transform: scale(1.2); background: #d4edda; }
             50% { transform: scale(1.1); }
             100% { transform: scale(1); }
         }
-        
+
         .sidebar {
             background: #f8f9fa;
             padding: 20px;
             border-radius: 10px;
             border: 2px solid #e9ecef;
         }
-        
+
         .sidebar h3 {
             margin: 0 0 15px 0;
             color: #333;
             text-align: center;
             font-size: 1.2em;
         }
-        
+
         .pieces-list {
             display: grid;
             gap: 8px;
             max-height: 400px;
             overflow-y: auto;
         }
-        
+
         .piece {
             display: flex;
             align-items: center;
@@ -250,19 +257,19 @@
             border-radius: 6px;
             transition: all 0.3s ease;
         }
-        
+
         .piece.found {
             background: #d4edda;
             border-color: #28a745;
             color: #155724;
         }
-        
+
         .piece-visual {
             display: flex;
             gap: 3px;
             margin-right: 10px;
         }
-        
+
         .piece-dot {
             width: 20px;
             height: 20px;
@@ -275,11 +282,11 @@
             font-size: 0.8em;
             font-weight: bold;
         }
-        
+
         .piece.found .piece-dot {
             background: #28a745;
         }
-        
+
         .records {
             margin-top: 30px;
             padding: 20px;
@@ -287,13 +294,13 @@
             border-radius: 10px;
             border: 2px solid #42858c;
         }
-        
+
         .records h3 {
             margin: 0 0 15px 0;
             color: #42858c;
             text-align: center;
         }
-        
+
         .record-item {
             display: flex;
             justify-content: space-between;
@@ -301,11 +308,11 @@
             border-bottom: 1px solid #cde7f0;
             color: #2c5aa0;
         }
-        
+
         .record-item:last-child {
             border-bottom: none;
         }
-        
+
         .success-modal {
             position: fixed;
             top: 0;
@@ -318,7 +325,7 @@
             justify-content: center;
             z-index: 1000;
         }
-        
+
         .welcome-modal {
             position: fixed;
             top: 0;
@@ -331,7 +338,7 @@
             justify-content: center;
             z-index: 1001;
         }
-        
+
         .welcome-content {
             background: white;
             padding: 40px;
@@ -343,32 +350,32 @@
             animation: slideIn 0.5s ease;
             box-shadow: 0 20px 40px rgba(0,0,0,0.3);
         }
-        
+
         .welcome-content h2 {
             color: #42858c;
             margin: 0 0 25px 0;
             font-size: 2.2em;
             text-align: center;
         }
-        
+
         .welcome-text p {
             margin: 15px 0;
             line-height: 1.6;
             color: #333;
         }
-        
+
         .welcome-text ul {
             margin: 15px 0;
             padding-left: 0;
         }
-        
+
         .welcome-text li {
             margin: 8px 0;
             line-height: 1.5;
             color: #555;
             list-style: none;
         }
-        
+
         .welcome-content button {
             background-color: #42858c;
             color: white;
@@ -382,12 +389,12 @@
             display: block;
             transition: all 0.3s ease;
         }
-        
+
         .welcome-content button:hover {
             transform: translateY(-2px);
             box-shadow: 0 8px 20px rgba(79, 172, 254, 0.4);
         }
-        
+
         .success-content {
             background: white;
             padding: 40px;
@@ -396,26 +403,26 @@
             max-width: 400px;
             animation: celebration 0.6s ease;
         }
-        
+
         @keyframes celebration {
             0% { transform: scale(0.5); opacity: 0; }
             50% { transform: scale(1.1); opacity: 1; }
             100% { transform: scale(1); opacity: 1; }
         }
-        
+
         .success-content h2 {
             color: #28a745;
             margin: 0 0 20px 0;
             font-size: 2em;
         }
-        
+
         .success-content .big-number {
             font-size: 3em;
             font-weight: bold;
             color: #42858c;
             margin: 20px 0;
         }
-        
+
         .saved-solutions-modal {
             position: fixed;
             top: 0;
@@ -428,7 +435,7 @@
             justify-content: center;
             z-index: 1000;
         }
-        
+
         .saved-solutions-content {
             background: white;
             padding: 30px;
@@ -438,12 +445,38 @@
             overflow-y: auto;
             animation: slideIn 0.3s ease;
         }
-        
+
+        .modal-description {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .modal-textarea {
+            width: 100%;
+            height: 200px;
+            font-family: monospace;
+            resize: vertical;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        .modal-actions {
+            text-align: center;
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+
         @keyframes slideIn {
             from { transform: translateY(-50px); opacity: 0; }
             to { transform: translateY(0); opacity: 1; }
         }
-        
+
         .solution-item {
             background: #f8f9fa;
             border: 2px solid #e9ecef;
@@ -453,29 +486,29 @@
             cursor: pointer;
             transition: all 0.3s ease;
         }
-        
+
         .solution-item:hover {
             border-color: #42858c;
             background: #f0f8ff;
         }
-        
+
         .solution-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
             margin-bottom: 10px;
         }
-        
+
         .solution-title {
             font-weight: bold;
             color: #333;
         }
-        
+
         .solution-stats {
             color: #666;
             font-size: 0.9em;
         }
-        
+
         .solution-preview {
             font-family: monospace;
             background: white;
@@ -485,7 +518,7 @@
             border: 1px solid #ddd;
             margin-top: 10px;
         }
-        
+
         .delete-solution {
             background: #dc3545;
             color: white;
@@ -495,56 +528,56 @@
             cursor: pointer;
             font-size: 0.8em;
         }
-        
+
         .delete-solution:hover {
             background: #c82333;
         }
-        
+
         @media (max-width: 1400px) {
             .game-section {
                 grid-template-columns: 1fr;
                 gap: 20px;
             }
-            
+
             .sidebar, .records-sidebar {
                 order: -1;
                 width: 100%;
                 height: auto;
                 max-height: 400px;
             }
-            
+
             .pieces-list {
                 height: 300px;
             }
-            
+
             #records-list {
                 max-height: 300px;
             }
         }
-        
+
         @media (max-width: 768px) {
             .controls {
                 flex-direction: column;
                 align-items: stretch;
             }
-            
+
             .stats {
                 flex-direction: column;
                 gap: 10px;
             }
-            
+
             .cell {
                 width: 35px;
                 height: 35px;
                 font-size: 1em;
             }
-            
+
             .welcome-content {
                 margin: 20px;
                 padding: 30px;
                 max-height: 85vh;
             }
-            
+
             .welcome-content h2 {
                 font-size: 1.8em;
             }
@@ -556,7 +589,7 @@
         <div class="header">
             <h1>Dominó Compactado</h1>
         </div>
-        
+
         <div class="main-content">
             <div class="controls">
                 <div class="control-group">
@@ -574,7 +607,7 @@
                         <option value="12">Dominó-12 (0-12, 91 piezas)</option>
                     </select>
                 </div>
-                
+
                 <div class="control-group">
                     <label for="grid-size">Tamaño de Cuadrícula</label>
                     <select id="grid-size">
@@ -586,14 +619,14 @@
                         <option value="20">20×20</option>
                     </select>
                 </div>
-                
+
                 <button onclick="clearGrid()">Limpiar Tablero</button>
                 <button onclick="checkSolution()">Verificar Solución</button>
                 <button onclick="optimizeLayout()">Centrar Diseño</button>
                 <button onclick="saveSolution()">Guardar Solución</button>
                 <button onclick="showSavedSolutions()">Ver Guardadas</button>
             </div>
-            
+
             <div class="game-section">
                 <div class="game-area">
                     <div class="stats">
@@ -610,17 +643,17 @@
                             <div class="stat-label">Mejor Solución</div>
                         </div>
                     </div>
-                    
+
                     <div class="grid-container">
                         <div class="grid" id="game-grid"></div>
                     </div>
                 </div>
-                
+
                 <div class="sidebar">
                     <h3>Piezas del Dominó</h3>
                     <div class="pieces-list" id="pieces-list"></div>
                 </div>
-                
+
                 <div class="records-sidebar">
                     <div class="records">
                         <h3>Mejores Soluciones</h3>
@@ -628,9 +661,14 @@
                     </div>
                 </div>
             </div>
+
+            <div class="import-export-controls">
+                <button onclick="showImportModal()">Importar</button>
+                <button onclick="showExportModal()">Exportar</button>
+            </div>
         </div>
     </div>
-    
+
     <div class="success-modal" id="success-modal">
         <div class="success-content">
             <h2>¡Felicitaciones!</h2>
@@ -649,16 +687,16 @@
             <h2>Dominó Compactado</h2>
             <div class="welcome-text">
                 <p>El juego usual de dominó combina los números del 0 al 6. Llamémoslo <strong>dominó-6</strong>. Así, el dominó que solo llega al número 4 se llamará <strong>dominó-4</strong>. El que llega al 10, <strong>dominó-10</strong>. En general, al dominó que llega al número n lo llamamos <strong>dominó-n</strong>.</p>
-                
+
                 <p>El <strong>dominó compactado</strong> consiste en disponer una serie de números en casillas de una cuadrícula, de manera que representen todas las piezas de un dominó-n en la cantidad de casillas lo más pequeña posible.</p>
-                
+
                 <p><strong>Las reglas:</strong></p>
                 <ul>
                     <li>• Cada pieza del dominó se forma con <strong>dos números vecinos</strong> en horizontal o vertical</li>
                     <li>• Los números pueden <strong>reutilizarse</strong> en múltiples piezas (por ejemplo, un 3 puede ser parte a la vez de las piezas 3-0, 3-3, 3-5 y 3-9)</li>
                     <li>• El objetivo es <strong>minimizar el área total</strong> de la solución</li>
                 </ul>
-                
+
                 <p><strong>Esta app:</strong></p>
                 <ul>
                     <li>• Permite elegir valores de n entre 3 y 12</li>
@@ -682,6 +720,32 @@
         </div>
     </div>
 
+    <!-- Modal de Importación -->
+    <div class="saved-solutions-modal" id="import-modal">
+        <div class="saved-solutions-content">
+            <h2>Importar Configuración</h2>
+            <p class="modal-description">Pega la configuración en formato de texto. Los números se ajustarán automáticamente (se restará 1 a cada uno).</p>
+            <textarea id="import-textarea" class="modal-textarea"></textarea>
+            <div class="modal-actions">
+                <button onclick="importGridData()">Importar</button>
+                <button onclick="closeImportModal()">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Exportación -->
+    <div class="saved-solutions-modal" id="export-modal">
+        <div class="saved-solutions-content">
+            <h2>Exportar Configuración</h2>
+            <p class="modal-description">Copia el texto de abajo. Las casillas vacías son 0 y se ha sumado 1 a cada número.</p>
+            <textarea id="export-textarea" readonly class="modal-textarea"></textarea>
+            <div class="modal-actions">
+                <button id="copy-button" onclick="copyExportData()">Copiar</button>
+                <button onclick="closeExportModal()">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
     <script>
         let currentGrid = [];
         let currentDominoSize = 6; // Cambiado: ahora por defecto dominó-6 (0-6)
@@ -690,29 +754,29 @@
         let dominoPieces = [];
         let foundPieces = new Set();
         let editingCell = null;
-        
+
         // Inicializar la aplicación
         function init() {
             // Mostrar modal de bienvenida
             showWelcomeModal();
-            
+
             // Configurar valores por defecto
             document.getElementById('domino-size').value = 6;
             document.getElementById('grid-size').value = 18;
-            
+
             // Inicializar en orden correcto
             createGrid();
             updateDominoSize(); // Esto establecerá currentDominoSize = 6 y generará las piezas
             loadRecords();
-            
+
             document.getElementById('domino-size').addEventListener('change', updateDominoSize);
             document.getElementById('grid-size').addEventListener('change', updateGridSize);
-            
+
             // Agregar evento para detectar teclas
             document.addEventListener('keydown', handleKeyDown);
             document.addEventListener('click', handleDocumentClick);
         }
-        
+
         // Actualizar el tamaño del dominó
         function updateDominoSize() {
             currentDominoSize = parseInt(document.getElementById('domino-size').value);
@@ -722,7 +786,7 @@
             updateStats();
             checkSolution();
         }
-        
+
         // Actualizar el tamaño de la cuadrícula
         function updateGridSize() {
             const gridValue = document.getElementById('grid-size').value;
@@ -736,7 +800,7 @@
             createGrid();
             checkSolution();
         }
-        
+
         // Generar las piezas del dominó (NUEVA LÓGICA)
         function generateDominoPieces() {
             dominoPieces = [];
@@ -747,19 +811,19 @@
                 }
             }
         }
-        
+
         // Crear la cuadrícula
         function createGrid() {
             const gridElement = document.getElementById('game-grid');
             gridElement.style.gridTemplateColumns = `repeat(${currentGridSize}, 1fr)`;
             gridElement.innerHTML = '';
-            
+
             currentGrid = [];
             for (let i = 0; i < currentGridHeight; i++) {
                 currentGrid[i] = [];
                 for (let j = 0; j < currentGridSize; j++) {
                     currentGrid[i][j] = '';
-                    
+
                     const cell = document.createElement('div');
                     cell.className = 'cell';
                     cell.dataset.row = i;
@@ -769,40 +833,40 @@
                 }
             }
         }
-        
+
         // Manejar clic en celda (NUEVA LÓGICA - input directo)
         function handleCellClick(event) {
             event.stopPropagation();
-            
+
             const row = parseInt(event.target.dataset.row);
             const col = parseInt(event.target.dataset.col);
-            
+
             startEditing(row, col, event.target);
         }
-        
+
         // Comenzar edición de celda
         function startEditing(row, col, cellElement) {
             if (editingCell) {
                 finishEditing();
             }
-            
+
             editingCell = { row, col, element: cellElement };
             cellElement.classList.add('editing');
-            
+
             const input = document.createElement('input');
             input.type = 'text';
             input.maxLength = 1;
             input.value = currentGrid[row][col];
-            
+
             cellElement.innerHTML = '';
             cellElement.appendChild(input);
             input.focus();
             input.select();
-            
+
             input.addEventListener('blur', finishEditing);
             input.addEventListener('keydown', handleInputKeyDown);
         }
-        
+
         // Manejar teclas en input
         function handleInputKeyDown(event) {
             if (event.key === 'Enter' || event.key === 'Tab') {
@@ -813,15 +877,15 @@
                 cancelEditing();
             }
         }
-        
+
         // Terminar edición
         function finishEditing() {
             if (!editingCell) return;
-            
+
             const { row, col, element } = editingCell;
             const input = element.querySelector('input');
             const value = input ? input.value.trim() : '';
-            
+
             if (value === '') {
                 // Borrar celda
                 currentGrid[row][col] = '';
@@ -843,21 +907,21 @@
                     }
                 }
             }
-            
+
             element.classList.remove('editing');
             editingCell = null;
-            
+
             checkSolution();
             updateStats();
         }
-        
+
         // Cancelar edición
         function cancelEditing() {
             if (!editingCell) return;
-            
+
             const { row, col, element } = editingCell;
             const oldValue = currentGrid[row][col];
-            
+
             element.textContent = oldValue;
             if (oldValue !== '') {
                 element.classList.add('filled');
@@ -865,35 +929,35 @@
             element.classList.remove('editing');
             editingCell = null;
         }
-        
+
         // Manejar click fuera de celdas
         function handleDocumentClick(event) {
             if (editingCell && !event.target.closest('.cell')) {
                 finishEditing();
             }
         }
-        
+
         // Manejar teclas globales
         function handleKeyDown(event) {
             if (event.key === 'Escape' && editingCell) {
                 cancelEditing();
             }
         }
-        
+
         // Verificar solución
         function checkSolution() {
             if (!currentGrid || currentGrid.length === 0) return;
-            
+
             foundPieces.clear();
             clearHighlights();
-            
+
             // Buscar piezas horizontales
             for (let i = 0; i < currentGridHeight; i++) {
                 for (let j = 0; j < currentGridSize - 1; j++) {
                     if (currentGrid[i] && currentGrid[i][j] !== '' && currentGrid[i][j + 1] !== '') {
                         const piece1 = [currentGrid[i][j], currentGrid[i][j + 1]];
                         const piece2 = [currentGrid[i][j + 1], currentGrid[i][j]];
-                        
+
                         for (let k = 0; k < dominoPieces.length; k++) {
                             const domPiece = dominoPieces[k];
                             if ((piece1[0] === domPiece[0] && piece1[1] === domPiece[1]) ||
@@ -905,15 +969,15 @@
                     }
                 }
             }
-            
+
             // Buscar piezas verticales
             for (let i = 0; i < currentGridHeight - 1; i++) {
                 for (let j = 0; j < currentGridSize; j++) {
-                    if (currentGrid[i] && currentGrid[i + 1] && 
+                    if (currentGrid[i] && currentGrid[i + 1] &&
                         currentGrid[i][j] !== '' && currentGrid[i + 1][j] !== '') {
                         const piece1 = [currentGrid[i][j], currentGrid[i + 1][j]];
                         const piece2 = [currentGrid[i + 1][j], currentGrid[i][j]];
-                        
+
                         for (let k = 0; k < dominoPieces.length; k++) {
                             const domPiece = dominoPieces[k];
                             if ((piece1[0] === domPiece[0] && piece1[1] === domPiece[1]) ||
@@ -925,9 +989,9 @@
                     }
                 }
             }
-            
+
             updatePiecesList();
-            
+
             // Verificar si se completó el dominó
             if (foundPieces.size === dominoPieces.length) {
                 const cellsUsed = getCellsUsed();
@@ -935,7 +999,7 @@
                 saveRecord(currentDominoSize, cellsUsed);
             }
         }
-        
+
         // Resaltar celdas
         function highlightCells(cells) {
             cells.forEach(([row, col]) => {
@@ -945,18 +1009,18 @@
                 }
             });
         }
-        
+
         // Limpiar resaltados
         function clearHighlights() {
             document.querySelectorAll('.cell').forEach(cell => {
                 cell.classList.remove('highlight');
             });
         }
-        
+
         // Obtener número de celdas usadas
         function getCellsUsed() {
             if (!currentGrid || currentGrid.length === 0) return 0;
-            
+
             let count = 0;
             for (let i = 0; i < currentGridHeight; i++) {
                 for (let j = 0; j < currentGridSize; j++) {
@@ -965,48 +1029,48 @@
             }
             return count;
         }
-        
+
         // Actualizar lista de piezas
         function updatePiecesList() {
             const piecesList = document.getElementById('pieces-list');
-            
+
             // Limpiar completamente la lista
             while (piecesList.firstChild) {
                 piecesList.removeChild(piecesList.firstChild);
             }
-            
+
             dominoPieces.forEach((piece, index) => {
                 const pieceElement = document.createElement('div');
                 pieceElement.className = 'piece';
-                
+
                 if (foundPieces.has(index)) {
                     pieceElement.classList.add('found');
                 }
-                
+
                 pieceElement.innerHTML = `
                     <div class="piece-visual">
                         <div class="piece-dot">${piece[0]}</div>
                         <div class="piece-dot">${piece[1]}</div>
                     </div>
                 `;
-                
+
                 piecesList.appendChild(pieceElement);
             });
         }
-        
+
         // Actualizar estadísticas
         function updateStats() {
             document.getElementById('cells-used').textContent = getCellsUsed();
             document.getElementById('pieces-found').textContent = `${foundPieces.size}/${dominoPieces.length}`;
-            
+
             const record = getRecord(currentDominoSize);
             document.getElementById('current-record').textContent = record ? record : '--';
         }
-        
+
         // Optimizar diseño (centrar)
         function optimizeLayout() {
             const usedCells = [];
-            
+
             // Encontrar todas las celdas usadas
             for (let i = 0; i < currentGridHeight; i++) {
                 for (let j = 0; j < currentGridSize; j++) {
@@ -1015,40 +1079,40 @@
                     }
                 }
             }
-            
+
             if (usedCells.length === 0) return;
-            
+
             // Encontrar límites
             let minRow = currentGridHeight, maxRow = -1;
             let minCol = currentGridSize, maxCol = -1;
-            
+
             usedCells.forEach(([row, col]) => {
                 minRow = Math.min(minRow, row);
                 maxRow = Math.max(maxRow, row);
                 minCol = Math.min(minCol, col);
                 maxCol = Math.max(maxCol, col);
             });
-            
+
             // Calcular desplazamiento para centrar
             const width = maxCol - minCol + 1;
             const height = maxRow - minRow + 1;
             const newStartRow = Math.floor((currentGridHeight - height) / 2);
             const newStartCol = Math.floor((currentGridSize - width) / 2);
-            
+
             // Si ya está centrado, no hacer nada
             if (newStartRow === minRow && newStartCol === minCol) {
                 alert('El diseño ya está centrado.');
                 return;
             }
-            
+
             // Limpiar grid
             clearGrid();
-            
+
             // Recolocar celdas centradas
             usedCells.forEach(([oldRow, oldCol, value]) => {
                 const newRow = newStartRow + (oldRow - minRow);
                 const newCol = newStartCol + (oldCol - minCol);
-                
+
                 if (newRow >= 0 && newRow < currentGridHeight && newCol >= 0 && newCol < currentGridSize) {
                     currentGrid[newRow][newCol] = value;
                     const cellElement = document.querySelector(`[data-row="${newRow}"][data-col="${newCol}"]`);
@@ -1058,19 +1122,19 @@
                     }
                 }
             });
-            
+
             checkSolution();
             updateStats();
         }
-        
+
         // Limpiar cuadrícula
         function clearGrid() {
             if (!currentGrid || currentGrid.length === 0) return;
-            
+
             if (editingCell) {
                 cancelEditing();
             }
-            
+
             for (let i = 0; i < currentGridHeight; i++) {
                 for (let j = 0; j < currentGridSize; j++) {
                     if (currentGrid[i]) {
@@ -1078,50 +1142,50 @@
                     }
                 }
             }
-            
+
             document.querySelectorAll('.cell').forEach(cell => {
                 cell.textContent = '';
                 cell.classList.remove('filled', 'highlight', 'last-placed');
             });
-            
+
             foundPieces.clear();
             updatePiecesList();
             updateStats();
         }
-        
+
         // Mostrar modal de éxito
         function showSuccessModal(cellsUsed) {
             const modal = document.getElementById('success-modal');
             const cellsElement = document.getElementById('success-cells');
             const newRecordMessage = document.getElementById('new-record-message');
-            
+
             cellsElement.textContent = cellsUsed;
-            
+
             const currentRecord = getRecord(currentDominoSize);
             if (!currentRecord || cellsUsed < currentRecord) {
                 newRecordMessage.style.display = 'block';
             } else {
                 newRecordMessage.style.display = 'none';
             }
-            
+
             modal.style.display = 'flex';
         }
-        
+
         // Cerrar modal de éxito
         function closeSuccessModal() {
             document.getElementById('success-modal').style.display = 'none';
             updateStats();
             loadRecords();
         }
-        
+
         // Guardar record
         function saveRecord(dominoSize, cellsUsed) {
             const records = JSON.parse(localStorage.getItem('dominoCompactadoRecords') || '{}');
-            
+
             if (!records[dominoSize] || cellsUsed < records[dominoSize]) {
                 records[dominoSize] = cellsUsed;
                 localStorage.setItem('dominoCompactadoRecords', JSON.stringify(records));
-                
+
                 // Auto-guardar la solución como nuevo record
                 const solution = {
                     id: Date.now(),
@@ -1135,25 +1199,25 @@
                     gridHeight: currentGridHeight,
                     timestamp: new Date().toLocaleString()
                 };
-                
+
                 const savedSolutions = getSavedSolutions();
                 savedSolutions.push(solution);
                 setSavedSolutions(savedSolutions);
             }
         }
-        
+
         // Obtener record
         function getRecord(dominoSize) {
             const records = JSON.parse(localStorage.getItem('dominoCompactadoRecords') || '{}');
             return records[dominoSize];
         }
-        
+
         // Cargar records
         function loadRecords() {
             const records = JSON.parse(localStorage.getItem('dominoCompactadoRecords') || '{}');
             const recordsList = document.getElementById('records-list');
             recordsList.innerHTML = '';
-            
+
             for (let size = 3; size <= 12; size++) {
                 const recordItem = document.createElement('div');
                 recordItem.className = 'record-item';
@@ -1164,7 +1228,7 @@
                 recordsList.appendChild(recordItem);
             }
         }
-        
+
         // Sistema de guardado de soluciones
         function saveSolution() {
             const cellsUsed = getCellsUsed();
@@ -1172,15 +1236,15 @@
                 alert('No hay ninguna configuración para guardar');
                 return;
             }
-            
+
             if (foundPieces.size !== dominoPieces.length) {
                 if (!confirm('Esta configuración no está completa. ¿Guardar de todas maneras?')) {
                     return;
                 }
             }
-            
+
             const name = prompt('Nombre para esta solución (opcional):') || `Dominó-${currentDominoSize} (${cellsUsed} casillas)`;
-            
+
             const solution = {
                 id: Date.now(),
                 name: name,
@@ -1193,29 +1257,29 @@
                 gridHeight: currentGridHeight,
                 timestamp: new Date().toLocaleString()
             };
-            
+
             const savedSolutions = getSavedSolutions();
             savedSolutions.push(solution);
             setSavedSolutions(savedSolutions);
-            
+
             alert('¡Solución guardada exitosamente!');
         }
-        
+
         function getSavedSolutions() {
             return JSON.parse(localStorage.getItem('dominoCompactadoSolutions') || '[]');
         }
-        
+
         function setSavedSolutions(solutions) {
             localStorage.setItem('dominoCompactadoSolutions', JSON.stringify(solutions));
         }
-        
+
         function showSavedSolutions() {
             const modal = document.getElementById('saved-solutions-modal');
             const solutionsList = document.getElementById('saved-solutions-list');
             const savedSolutions = getSavedSolutions();
-            
+
             solutionsList.innerHTML = '';
-            
+
             if (savedSolutions.length === 0) {
                 solutionsList.innerHTML = '<p style="text-align: center; color: #666;">No hay soluciones guardadas</p>';
             } else {
@@ -1224,15 +1288,15 @@
                     if (a.dominoSize !== b.dominoSize) return a.dominoSize - b.dominoSize;
                     return a.cellsUsed - b.cellsUsed;
                 });
-                
+
                 savedSolutions.forEach(solution => {
                     const solutionDiv = document.createElement('div');
                     solutionDiv.className = 'solution-item';
                     solutionDiv.onclick = () => loadSolution(solution);
-                    
+
                     const preview = generateSolutionPreview(solution);
                     const isComplete = solution.piecesFound === solution.totalPieces;
-                    
+
                     solutionDiv.innerHTML = `
                     <div class="solution-header">
                         <div class="solution-title">
@@ -1247,18 +1311,18 @@
                         </div>
                         <div class="solution-preview">${preview}</div>
                     `;
-                    
+
                     solutionsList.appendChild(solutionDiv);
                 });
             }
-            
+
             modal.style.display = 'flex';
         }
-        
+
         function generateSolutionPreview(solution) {
             const grid = solution.grid;
             let minRow = grid.length, maxRow = -1, minCol = grid[0].length, maxCol = -1;
-            
+
             // Encontrar límites de la configuración
             for (let i = 0; i < grid.length; i++) {
                 for (let j = 0; j < grid[i].length; j++) {
@@ -1270,9 +1334,9 @@
                     }
                 }
             }
-            
+
             if (minRow > maxRow) return 'Configuración vacía';
-            
+
             let preview = '';
             for (let i = minRow; i <= maxRow; i++) {
                 for (let j = minCol; j <= maxCol; j++) {
@@ -1281,19 +1345,19 @@
                 }
                 preview += '\n';
             }
-            
+
             return preview;
         }
-        
+
         function loadSolution(solution) {
             if (editingCell) {
                 cancelEditing();
             }
-            
+
             // Cambiar al dominó correspondiente
             document.getElementById('domino-size').value = solution.dominoSize;
             updateDominoSize();
-            
+
             // Cambiar tamaño de grid si es necesario
             if (solution.gridSize !== currentGridSize || (solution.gridHeight && solution.gridHeight !== currentGridHeight)) {
                 if (solution.gridSize === 18 && solution.gridHeight === 11) {
@@ -1303,10 +1367,10 @@
                 }
                 updateGridSize();
             }
-            
+
             // Limpiar grid actual
             clearGrid();
-            
+
             // Cargar la configuración
             for (let i = 0; i < solution.grid.length && i < currentGridHeight; i++) {
                 for (let j = 0; j < solution.grid[i].length && j < currentGridSize; j++) {
@@ -1320,49 +1384,178 @@
                     }
                 }
             }
-            
+
             // Verificar solución y actualizar stats
             checkSolution();
             updateStats();
-            
+
             // Cerrar modal
             closeSavedSolutionsModal();
-            
+
             alert(`Solución "${solution.name}" cargada exitosamente`);
         }
-        
+
         function deleteSolution(solutionId) {
             if (!confirm('¿Estás seguro de que quieres eliminar esta solución?')) {
                 return;
             }
-            
+
             const savedSolutions = getSavedSolutions();
             const filteredSolutions = savedSolutions.filter(s => s.id !== solutionId);
             setSavedSolutions(filteredSolutions);
-            
+
             // Actualizar la lista mostrada
             showSavedSolutions();
         }
-        
+
         function closeSavedSolutionsModal() {
             document.getElementById('saved-solutions-modal').style.display = 'none';
         }
-        
+
+        // --- Funciones de Importar/Exportar ---
+
+        function showExportModal() {
+            const exportData = [];
+            for (let i = 0; i < currentGridHeight; i++) {
+                const row = [];
+                for (let j = 0; j < currentGridSize; j++) {
+                    const value = currentGrid[i][j];
+                    if (value === '') {
+                        row.push(0);
+                    } else {
+                        row.push(value + 1);
+                    }
+                }
+                exportData.push(`| ${row.join(',')}`);
+            }
+
+            const modal = document.getElementById('export-modal');
+            const textarea = document.getElementById('export-textarea');
+            textarea.value = exportData.join('\n');
+
+            document.getElementById('copy-button').textContent = 'Copiar';
+            modal.style.display = 'flex';
+        }
+
+        function closeExportModal() {
+            document.getElementById('export-modal').style.display = 'none';
+        }
+
+        function copyExportData() {
+            const textarea = document.getElementById('export-textarea');
+            navigator.clipboard.writeText(textarea.value).then(() => {
+                document.getElementById('copy-button').textContent = '¡Copiado!';
+            }).catch(err => {
+                console.error('Error al copiar texto: ', err);
+                alert('No se pudo copiar al portapapeles.');
+            });
+        }
+
+        function showImportModal() {
+            const modal = document.getElementById('import-modal');
+            document.getElementById('import-textarea').value = '';
+            modal.style.display = 'flex';
+        }
+
+        function closeImportModal() {
+            document.getElementById('import-modal').style.display = 'none';
+        }
+
+        function redrawGrid() {
+            for (let i = 0; i < currentGridHeight; i++) {
+                for (let j = 0; j < currentGridSize; j++) {
+                    const cellElement = document.querySelector(`.cell[data-row="${i}"][data-col="${j}"]`);
+                    if (cellElement) {
+                        const value = currentGrid[i][j];
+                        cellElement.textContent = value;
+                        if (value === '') {
+                            cellElement.classList.remove('filled');
+                        } else {
+                            cellElement.classList.add('filled');
+                        }
+                    }
+                }
+            }
+        }
+
+        function importGridData() {
+            const text = document.getElementById('import-textarea').value;
+            const lines = text.trim().split('\n');
+
+            const newGridData = [];
+
+            for (let i = 0; i < lines.length; i++) {
+                let line = lines[i].trim();
+                if (line.startsWith('|')) {
+                    line = line.substring(1).trim();
+                }
+
+                if (line === '') continue;
+
+                // Remove whitespace to make parsing more robust
+                const lineWithoutSpaces = line.replace(/\s/g, '');
+
+                if (/[^0-9,]/.test(lineWithoutSpaces)) {
+                    alert('Texto no válido');
+                    return;
+                }
+
+                const parts = lineWithoutSpaces.split(',');
+                if (parts.some(p => p === '')) {
+                     alert('Texto no válido');
+                     return;
+                }
+
+                const row = parts.map(p => parseInt(p, 10));
+                newGridData.push(row);
+            }
+
+            if (newGridData.length > currentGridHeight || newGridData.some(r => r.length > currentGridSize)) {
+                alert('Texto no válido: La configuración importada es más grande que el tablero actual.');
+                return;
+            }
+
+            // Pre-check all numbers before applying anything
+            for (const row of newGridData) {
+                for (const value of row) {
+                    const newValue = value - 1;
+                    if (value > 0 && newValue > currentDominoSize) {
+                        alert(`Texto no válido: El número ${value} es demasiado grande para el actual Dominó-${currentDominoSize}.`);
+                        return;
+                    }
+                }
+            }
+
+            clearGrid();
+
+            for (let i = 0; i < newGridData.length; i++) {
+                for (let j = 0; j < newGridData[i].length; j++) {
+                    const value = newGridData[i][j];
+                    currentGrid[i][j] = value === 0 ? '' : value - 1;
+                }
+            }
+
+            redrawGrid();
+            checkSolution();
+            updateStats();
+            closeImportModal();
+        }
+
         // Modal de bienvenida
         function showWelcomeModal() {
             // Solo mostrar si es la primera vez (no hay records guardados)
             const hasVisited = localStorage.getItem('dominoCompactadoVisited');
-            
+
             if (!hasVisited) {
                 document.getElementById('welcome-modal').style.display = 'flex';
             }
         }
-        
+
         function closeWelcomeModal() {
             document.getElementById('welcome-modal').style.display = 'none';
             localStorage.setItem('dominoCompactadoVisited', 'true');
         }
-        
+
         // Inicializar al cargar la página
         window.addEventListener('DOMContentLoaded', init);
     </script>
